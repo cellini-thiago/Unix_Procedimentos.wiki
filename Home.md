@@ -18,4 +18,4 @@
 
 * **OSF1 - [ UNIX_SERVER ]**
 
-* **SUNOS - [ UNIX_SERVER ]**
+* **ORACLE_SUNOS - [ UNIX_SERVER ]**
