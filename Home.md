@@ -7,8 +7,6 @@
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Desbloquear-e-Resetar-Senha-de-Usuário-[-HP-UX-]">Desbloquear e Resetar Senha de Usuário [ HP_UX ]</a>
 </li>
 
-***
-
 * **IBM_AIX - [ UNIX_SERVER ]**
 <li>
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Desbloquear-usua%CC%81rios-e-zerar-tentativas-falhas-de-login-%5B-IBM_AIX-%5D">Desbloquear usuários e zerar tentativas falhas de login [ IBM_AIX ]</a>
@@ -18,10 +16,6 @@
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocar-disco-Reconhecer-Estender_vg-Criar-File-System-%5B-IBM_AIX-%5D">Alocar disco Reconhecer Estender_vg Criar File System [ IBM_AIX ]</a>
 </li>
 
-***
-
 * **OSF1 - [ UNIX_SERVER ]**
-
-***
 
 * **SUNOS - [ UNIX_SERVER ]**
