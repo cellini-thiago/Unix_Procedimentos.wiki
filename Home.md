@@ -25,6 +25,9 @@
 ###
 
 * **OSF/1_UNIX - [ UNIX_SERVER ]**
+<li>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocando-discos-para-DataBases-%5B-OSF-1_UNIX-%5D">Alocando-discos-para-DataBases [ OSF/1_UNIX ]<a>
+</li>
 
 ###
 
