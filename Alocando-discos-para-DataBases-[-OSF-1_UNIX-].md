@@ -7,20 +7,20 @@ Compaq Tru64 UNIX P5.1B (Rev. 1260); Fri Apr 29 16:35:24 EDT 2005
 Compaq Tru64 UNIX V5.1B (Rev. 2650); Sat Jul 15 01:07:09 BRT 2006</code></pre>
 
 2. Navegue até a seguinte estrutura:
-<pre><code>root@osf1/ # cd /var/tmp</code></pre>
+<pre><code>[root@osf1/ #] cd /var/tmp</code></pre>
 
 3. Execute um [ **syminq** ] jogando a saída do mesmo para um arquivo:
-<pre><coderoot@osf1/var/tmp # syminq > syminq.antes</code></pre>
+<pre><code>[root@osf1/var/tmp #] syminq > syminq.antes</code></pre>
 
 4. Reconhecendo os discos apresentados no servidor pela equipe de [ **Storage** ]:
-<pre><coderoot@osf1/var/tmp # hwmgr -scan scsi
+<pre><code>[root@osf1/var/tmp #] hwmgr -scan scsi
 hwmgr: Scan request successfully initiated</code></pre>
 
 5. Execute novamente o [ **syminq** ] com a saída do mesmo para um arquivo diferente:
-<pre><coderoot@osf1/var/tmp # syminq > syminq.depois</code></pre>
+<pre><code>[root@osf1/var/tmp #] syminq > syminq.depois</code></pre>
 
 6. Comparar os dois arquivos gerados acima , para identificar os novos discos:
-<pre><coderoot@osf1/var/tmp # diff syminq.antes syminq.depois
+<pre><code>[root@osf1/var/tmp #] diff syminq.antes syminq.depois
 42a43,44
 > /dev/rdisk/dsk1395c M(8)   EMC       SYMMETRIX    5874 47024B8000   77760000
 > /dev/rdisk/dsk1396c M(8)   EMC       SYMMETRIX    5874 47024C5000   77760000
