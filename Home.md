@@ -25,3 +25,6 @@
 ###
 
 * **ORACLE_SUNOS - [ UNIX_SERVER ]**
+<li>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Comando-Uteis-%5B-ORACLE_SUNOS-%5D">Comando Uteis [ ORACLE_SUNOS ]<a/>
+</li>
