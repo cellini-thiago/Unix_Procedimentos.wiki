@@ -1,12 +1,20 @@
 ## Wiki - Procedimentos_Unix
 
-### Nessa pagina você contra os procedimentos dos seguinte S.O - UNIX:
+### Nessa pagina você contra os procedimentos dos seguinte S.Os - UNIX:
 
 <li>HP_UX - [ UNIX_SERVER ]
 </li>
 
-
-
 * **IBM_AIX - [ UNIX_SERVER ]**
-* **OSF1 - [ UNIX_SERVER ]**
+<li>
+<a href="https://github.com/cellini-thiago/Aix_Procedimentos/wiki/AIX-%E2%80%93-Desbloquear-usua%CC%81rios-e-zerar-tentativas-falhas-de-login">Desbloquear usuários e zerar tentativas falhas de login</a>
+</li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Aix_Procedimentos/wiki/Alocar-disco-Reconhecer-Estender_vg-Criar-File-System">Alocar disco-Reconhecer-Estender_vg-Criar File System</a>
+</li>
+
+<li>OSF1 - [ UNIX_SERVER ]
+</li>
+
 * **SUNOS - [ UNIX_SERVER ]**
