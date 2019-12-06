@@ -1,8 +1,12 @@
 ## Wiki - Procedimentos_Unix
 
-Nessa pagina você contra os procedimentos dos seguinte S.O - UNIX:
+### Nessa pagina você contra os procedimentos dos seguinte S.O - UNIX:
 
-* AIX_Procediemntos
-* HP_UX_Procedimentos
-* OSF1_Procedimentos
-* SUNOS_Procedimentos
+<li>HP_UX - [ UNIX_SERVER ]
+</li>
+
+
+
+* **IBM_AIX - [ UNIX_SERVER ]**
+* **OSF1 - [ UNIX_SERVER ]**
+* **SUNOS - [ UNIX_SERVER ]**
