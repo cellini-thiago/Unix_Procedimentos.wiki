@@ -1,3 +1,7 @@
+## Atenção! Se atentar nas bases a serem criadas no servidor:
+### [salesp2data] ou [salesp2indx]
+
+
 1. Logar no servidor:
 <pre><code>[root@server01 ~]# ssh serverosf1
 Last login: Wed Nov 27 18:10:32 BRST 2019 from server01.internal.com.br
