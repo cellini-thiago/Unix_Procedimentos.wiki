@@ -58,7 +58,7 @@ Saída do comando acima mostra que o disco não está [**LABELED**]
 14. Criando [**MOUNT POINT**]
 <pre><code>[root@osf1/var/tmp #] mkdir /salesp2data_56</code></pre>
 
-### Adicionar o mesmo no [**FSTB**]
+> ### Adicionar o mesmo no [**FSTB**]
 
 15 . Montar o File System
 <pre><code>[root@osf1/var/tmp #] mount /salesp2data_56</code></pre>
@@ -74,4 +74,4 @@ drwxr-xr-x   3 root     system      8192 Nov 27 18:15 /salesp2data_56</code></pr
 <pre><code>[root@osf1/var/tmp #] ls -ld /salesp2data_56
 drwxr-xr-x   3 oracle9i dba         8192 Nov 27 18:15 /salesp2data_56</code></pre>
 
-FEITO
+Done!
