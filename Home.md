@@ -11,7 +11,7 @@
 
 * **IBM_AIX - [ UNIX_SERVER ]**
 <li>
-<a href="https://github.com/cellini-thiago/Aix_Procedimentos/wiki/AIX-%E2%80%93-Desbloquear-usua%CC%81rios-e-zerar-tentativas-falhas-de-login">Desbloquear usuários e zerar tentativas falhas de login</a>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Desbloquear-usua%CC%81rios-e-zerar-tentativas-falhas-de-login-%5B-IBM_AIX-%5D">Desbloquear usuários e zerar tentativas falhas de login [ IBM_AIX ]</a>
 </li>
 
 <li>
