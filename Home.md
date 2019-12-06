@@ -18,6 +18,10 @@
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocar-disco-Reconhecer-Estender_vg-Criar-File-System-%5B-IBM_AIX-%5D">Alocar disco Reconhecer Estender_vg Criar File System [ IBM_AIX ]</a>
 </li>
 
+<li>
+<a href"https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Estender-File-Systems-%5B-IBM_AIX-%5D">Estender File Systems [ IBM_AIX ]</a>
+</li>
+
 ###
 
 * **OSF/1_UNIX - [ UNIX_SERVER ]**
