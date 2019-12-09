@@ -22,6 +22,10 @@
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Estender-File-Systems-%5B-IBM_AIX-%5D">Estender File Systems [ IBM_AIX ]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Comandos-uteis-%5B-IBM_AIX-%5D">Comandos uteis [ AIX_IBM ]<a/>
+<li>
+
 ###
 
 * **OSF/1_UNIX - [ UNIX_SERVER ]**
