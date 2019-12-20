@@ -34,7 +34,7 @@
 </li>
 
 <li>
-<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocar-discos-para-%5BFile-Systems%5D-no-%5BTRU64%5D">Alocar discos para [File Systems] no [OSF_1_UNIX]</a>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocar-discos-para-%5BFile-Systems%5D-no-%5BOSF_1_UNIX%5D">Alocar discos para [File Systems] no [OSF_1_UNIX]</a>
 </li>
 
 ###
