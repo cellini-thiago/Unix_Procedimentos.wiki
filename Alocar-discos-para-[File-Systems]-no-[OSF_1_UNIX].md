@@ -31,10 +31,10 @@ hwmgr: Scan request successfully initiated</code></pre>
         SCSI                DEVICE    DEVICE  DRIVER NUM  DEVICE FIRST
  HWID:  DEVICEID HOSTNAME   TYPE      SUBTYPE OWNER  PATH FILE   VALID PATH
 -------------------------------------------------------------------------
-  512:  54       snedigj11  disk      none    2      2    dsk1065 [7/1/2]
-  513:  55       snedigj11  disk      none    2      2    dsk1066 [7/1/3]
-  514:  62       snedigj11  disk      none    2      2    dsk1067 [7/1/4]
-  815:  8        snedigj11  disk      none    0      2    dsk2016 [3/0/67]</code></pre>
+  512:  54       server_name  disk      none    2      2    dsk1065 [7/1/2]
+  513:  55       server_name  disk      none    2      2    dsk1066 [7/1/3]
+  514:  62       server_name  disk      none    2      2    dsk1067 [7/1/4]
+  815:  8        server_name  disk      none    0      2    dsk2016 [3/0/67]</code></pre>
 
 * Grepar o disco sem a letra [**c**]:
 <pre><code>[root@tru64] # hwmgr -show scsi | grep dsk2016
