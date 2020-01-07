@@ -23,8 +23,8 @@
 </li>
 
 <li>
-<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Comandos-uteis-%5B-IBM_AIX-%5D">Comandos uteis [AIX_IBM]<a/>
-<li>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Comandos-uteis-%5B-IBM_AIX-%5D">Comandos uteis [AIX_IBM]</a>
+</li>
 
 <li>
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Maximum-allocation-for-logical-volume-%5Blv_name%5D-is-512---%5BIBM_AIX%5D">Maximum allocation for logical volume [lv_name] is 512 [IBM_AIX]</a>
