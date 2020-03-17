@@ -7,6 +7,10 @@
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Desbloquear-e-Resetar-Senha-de-Usuário-[-HP-UX-]">Desbloquear e Resetar Senha de Usuário [HP_UX]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/Cria%C3%A7%C3%A3o-LVM-%5BHPUX---B.11.31%5D-[-HP-UX-]">Criação LVM [HP_UX - B.11.31]</a>
+</li>
+
 ###
 
 * **IBM_AIX - [UNIX_SERVER]**
