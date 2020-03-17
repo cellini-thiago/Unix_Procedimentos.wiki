@@ -54,6 +54,9 @@ Free PE 13
 Autoswitch On</code></pre>
 
 ##### 5 – Agora vamos criar nosso Logical Volume Manager, execute o comando “lvcreate” com a opção –L especificando o tamanho em MB
+##### ATENÇÃO. PARA ENTREGAR TODO O ESPAÇO DO [VG] AO [LVOL], REALIZAR A SEGUINTE CONTA. [Total PE * PE Size (Mbytes)]. COLETE ESSES VALORES ATRAVÉS DO SEGUINTE COMANDO [vgdisplay -v vgNAME].
+<pre><code>PE Size (Mbytes)            4
+Total PE                    18983</code></pre>
 <pre><code>root@hp-ux:/# lvcreate -n lvol_test -L 256 vg_new
 Logical volume “/dev/vg_new/lvol_test_S2” has been successfully created with
 character device “/dev/vg_new/rlvol_test_S2”.
