@@ -24,7 +24,7 @@ hwmgr: Scan request successfully initiated</code></pre>
 <pre><code>[root@osf1/var/tmp #] syminq > syminq.new</code></pre>
 
 6. Comparar os dois arquivos gerados acima , para identificar os novos discos:
-<pre><code>[root@osf1/var/tmp #] diff syminq.antes syminq.depois
+<pre><code>[root@osf1/var/tmp #] diff syminq.old syminq.new
 > /dev/rdisk/dsk1395c M(8)   EMC       SYMMETRIX    5874 47024B8000   77760000
 > /dev/rdisk/dsk1396c M(8)   EMC       SYMMETRIX    5874 47024C5000   77760000
 > /dev/rdisk/dsk1397c M(8)   EMC       SYMMETRIX    5874 47024CD000   77760000
