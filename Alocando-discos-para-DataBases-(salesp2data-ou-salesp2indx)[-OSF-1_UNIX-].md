@@ -51,10 +51,10 @@ Saída do comando acima mostra que o disco não está [**LABELED**]
 ###
 
 11. Criar [**LABELED**] para o disco
-<pre><code>[root@osf1/var/tmp] # disklabel -rw dskNAME</code></pre>
+<pre><code>[root@osf1/var/tmp] # disklabel -rw dskNAMEc</code></pre>
 
 12. Criando [**DOMAIN**]
-<pre><code>[root@osf1/var/tmp #] mkfdmn /dev/disk/dskNAME salesp2_84_dmn</code></pre>
+<pre><code>[root@osf1/var/tmp #] mkfdmn /dev/disk/dskNAMEc salesp2_84_dmn</code></pre>
 
 13 . Criando o File System
 <pre><code>[root@osf1/var/tmp #] mkfset salesp2_84_dmn salesp2data_56</code></pre>
