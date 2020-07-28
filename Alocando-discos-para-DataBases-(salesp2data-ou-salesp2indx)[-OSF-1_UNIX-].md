@@ -44,7 +44,7 @@ salesp2_83_dmn#salesp2data_55         74G         32K         74G     1%    [/sa
 9. Execute um [**DF**] grepando um [**DOMAIN**] sequencial que não exista no servidor: [EM NOSSO EXEMPLO O **DOMAIN** INEXISTENTE É O **salesp2_84**]<pre><code>[root@OSF1/var/tmp #] df -h | grep -i salesp2_84</code></pre>Domain [**salesp2_84**] INEXISTENTE.
 
 10. Verificar se o disco esta com o status [**LABELED**]
-<pre><code>[root@osf1/var/tmp #] disklabel -r dskNAME
+<pre><code>[root@osf1/var/tmp #] disklabel -r dskNAMEc
   disklabel: Disk /dev/rdisk/dskNAME is unlabeled</code></pre>
 Saída do comando acima mostra que o disco não está [**LABELED**]
 
