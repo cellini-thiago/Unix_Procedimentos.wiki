@@ -38,7 +38,7 @@
 
 * **OSF/1_UNIX - [UNIX_SERVER]**
 <li>
-<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocando-discos-para-DataBases-(salesp2data-ou-salesp2indx)%5B-OSF-1_UNIX-%5D">Alocando discos para DataBases (salesp2data ou salesp2indx)[OSF_1_UNIX]</a>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Alocando-discos-para-DataBases-(salesp2data-ou-salesp2indx)%5B-OSF-1_UNIX-%5D">Alocando discos para DataBases (salesp2data ou salesp2indx) [OSF_1_UNIX]</a>
 </li>
 
 <li>
