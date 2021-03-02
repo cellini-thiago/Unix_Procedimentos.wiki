@@ -11,6 +11,10 @@
 <a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/Cria%C3%A7%C3%A3o-LVM-%5BHPUX---B.11.31%5D">Criação LVM [HP_UX - B.11.31]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/Restart-Networker-HPUX">Restart Networker [HPUX] </a>
+</li>
+
 ###
 
 * **IBM_AIX - [UNIX_SERVER]**
