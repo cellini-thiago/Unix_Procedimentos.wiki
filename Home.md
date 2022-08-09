@@ -38,6 +38,10 @@
 <a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Maximum-allocation-for-logical-volume-%5Blv_name%5D-is-512---%5BIBM_AIX%5D">Maximum allocation for logical volume [lv_name] is 512 [IBM_AIX]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/AIX:-Stop-Start-EMC-Networker-Service">Stop/Start EMC Networker Service [IBM_AIX]</a>
+</li>
+
 ###
 
 * **OSF/1_UNIX - [UNIX_SERVER]**
