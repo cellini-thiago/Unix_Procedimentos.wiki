@@ -19,7 +19,11 @@
 
 * **IBM_AIX - [UNIX_SERVER]**
 <li>
-<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Desbloquear-usua%CC%81rios-e-zerar-tentativas-falhas-de-login-%5B-IBM_AIX-%5D">Desbloquear usuários e zerar tentativas falhas de login [IBM_AIX]</a>
+<a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/AIX-LVM-%E2%80%93-Creating-VG,-LV-and-File-System">AIX LVM – Creating VG, LV and File System [IBM_AIX]</a>
+</li>
+
+<li>
+<a href="https://github.com/cellini-thiago/-Unix_Procedimentos-/wiki/Desbloquear-usua%CC%81rios-e-zerar-tentativas-falhas-de-login-%5B-IBM_AIX-%5D">Desbloquear usuários e zerar tentativas falhas de login [IBM_AIX]</a>
 </li>
 
 <li>
