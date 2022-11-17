@@ -91,3 +91,6 @@
 ![http://www.unixdcbees.com/wp-content/uploads/2015/07/19.png](http://www.unixdcbees.com/wp-content/uploads/2015/07/19.png)
 
 Done!
+
+#### MAIS PROCEDIMENTOS DE AIX;
+[https://www.unixdcbees.com/](https://www.unixdcbees.com/)
