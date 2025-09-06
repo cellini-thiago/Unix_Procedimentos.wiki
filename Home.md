@@ -4,7 +4,7 @@
 
 * **HP_UX - [UNIX_SERVER]**
 <li>
-<a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/Desbloquear-e-Resetar-Senha-de-Usuário-[-HP-UX-]">Desbloquear e Resetar Senha de Usuário [HP_UX]</a>
+<a href="https://github.com/cellini-thiago/Unix_Procedimentos/wiki/Desbloquear-e-Resetar-Senha-de-Usuário-%5B-HP-UX-%5D[-HP-UX-]">Desbloquear e Resetar Senha de Usuário [HP_UX]</a>
 </li>
 
 
